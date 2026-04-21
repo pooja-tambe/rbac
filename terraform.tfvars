@@ -1,0 +1,12 @@
+rg_name = "rbac-myrg"
+location = "central us"
+storageacc= "rbacstorage9847"
+nic_name="mynic"
+key_vault_name ="mykeyvault87"
+subnet_name ="subnet-rbac"
+vnet_name="rbac-vent"
+nic_attch="rbac-nic"
+nsg_name="rbac-nsg"
+size_vm ="Stanadard_b1s"
+vm_name = "linux-vm"
+
